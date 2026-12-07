@@ -8,6 +8,7 @@ public class MainConsola {
 
     public static void main(String[] args) {
 
+        GUI.mostrarTitulo();
         GUI.mostrarMenu();
 
     }
